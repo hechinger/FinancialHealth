@@ -1207,44 +1207,29 @@
     "city": null,
     "control_label": "Public",
     "category": null,
-    "latest_cut_date": "2026-02-09",
-    "latest_cut_label": "60 staff layoffs and 10 vacant positions eliminated to address $17.5M structural deficit",
+    "latest_cut_date": "2026-02-03",
+    "latest_cut_label": "45 classified staff laid off to address $17.5M structural deficit",
     "confirmed_closure_announcement": false,
     "confirmed_closure_badge_kind": {},
     "confirmed_closure_announcement_date": {},
     "confirmed_closure_source_url": {},
     "confirmed_closure_evidence_text": {},
-    "cut_count": 2,
+    "cut_count": 1,
     "landing_cuts": [
       {
-        "announcement_date": "2026-02-09",
+        "announcement_date": "2026-02-03",
         "announcement_year": 2026,
-        "program_name": "60 staff layoffs and 10 vacant positions eliminated to address $17.5M structural deficit",
+        "program_name": "45 classified staff laid off to address $17.5M structural deficit",
         "cut_type": "staff_layoff",
-        "cut_label_public": "60 staff layoffs and 10 vacant positions eliminated to address $17.5M structural deficit",
+        "cut_label_public": "45 classified staff laid off to address $17.5M structural deficit",
         "primary_display_category": "Staff layoffs",
         "display_category": "Staff layoffs",
         "display_categories": [
           "Staff layoffs"
         ],
-        "positions_affected": 60,
-        "faculty_affected": 60,
+        "positions_affected": 45,
+        "faculty_affected": 45,
         "source_url": "https://www.highereddive.com/news/santa-monica-college-layoffs-deficit/811552/"
-      },
-      {
-        "announcement_date": "2026-01-31",
-        "announcement_year": 2026,
-        "program_name": "Staff layoff",
-        "cut_type": "staff_layoff",
-        "cut_label_public": "SMC eliminating ~70 classified and management positions in response to $16.7M projected deficit that could deplete financial reserves by 2026-27, after already…",
-        "primary_display_category": "Staff layoffs",
-        "display_category": "Staff layoffs",
-        "display_categories": [
-          "Staff layoffs"
-        ],
-        "positions_affected": 74,
-        "faculty_affected": 74,
-        "source_url": "https://www.smdp.com/layoffs-coming-to-santa-monica-college-as-the-school-runs-out-of-money-next-year/"
       }
     ]
   },
@@ -4039,7 +4024,7 @@
           "Staff layoffs"
         ],
         "positions_affected": 96,
-        "faculty_affected": 96,
+        "faculty_affected": null,
         "source_url": "https://www.wdrb.com/news/education/university-of-kentucky-restructuring-leads-to-hundreds-of-employee-layoffs/article_9d0325bd-1964-41a3-95d1-586172425025.html"
       }
     ]
