@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-14",
   "covered_accreditors": ["HLC", "MSCHE", "NECHE", "NWCCU", "SACSCOC", "WSCUC"],
   "source_coverage": [
     {
@@ -244,10 +244,10 @@
     },
     {
       "row_type": "action_count",
-      "accreditor": "MSCHE",
-      "action_type": "commission_action",
-      "action_status": null,
-      "n": 13,
+      "accreditor": "NECHE",
+      "action_type": "other",
+      "action_status": "active",
+      "n": 14,
       "resource_type": null,
       "fetch_total_count": null,
       "fetch_fresh_count": null,
@@ -259,9 +259,9 @@
     },
     {
       "row_type": "action_count",
-      "accreditor": "NECHE",
-      "action_type": "other",
-      "action_status": "active",
+      "accreditor": "MSCHE",
+      "action_type": "commission_action",
+      "action_status": null,
       "n": 13,
       "resource_type": null,
       "fetch_total_count": null,
@@ -424,6 +424,21 @@
     },
     {
       "row_type": "action_count",
+      "accreditor": "NECHE",
+      "action_type": "warning",
+      "action_status": "active",
+      "n": 2,
+      "resource_type": null,
+      "fetch_total_count": null,
+      "fetch_fresh_count": null,
+      "fetch_cache_read_count": null,
+      "fetch_cache_fallback_count": null,
+      "fetch_cache_age_min_days": null,
+      "fetch_cache_age_max_days": null,
+      "scrape_row_count": null
+    },
+    {
+      "row_type": "action_count",
       "accreditor": "WSCUC",
       "action_type": "show_cause",
       "action_status": "active",
@@ -505,11 +520,11 @@
       "n": null,
       "resource_type": "html",
       "fetch_total_count": 46,
-      "fetch_fresh_count": 45,
+      "fetch_fresh_count": 34,
       "fetch_cache_read_count": 0,
-      "fetch_cache_fallback_count": 1,
-      "fetch_cache_age_min_days": 7.0153,
-      "fetch_cache_age_max_days": 7.0153,
+      "fetch_cache_fallback_count": 12,
+      "fetch_cache_age_min_days": 7.2429,
+      "fetch_cache_age_max_days": 14.2582,
       "scrape_row_count": 2824
     },
     {
@@ -534,13 +549,13 @@
       "action_status": null,
       "n": null,
       "resource_type": "binary",
-      "fetch_total_count": 27,
-      "fetch_fresh_count": 27,
+      "fetch_total_count": 28,
+      "fetch_fresh_count": 28,
       "fetch_cache_read_count": 0,
       "fetch_cache_fallback_count": 0,
       "fetch_cache_age_min_days": null,
       "fetch_cache_age_max_days": null,
-      "scrape_row_count": 46
+      "scrape_row_count": 49
     },
     {
       "row_type": "fetch_summary",
@@ -549,13 +564,13 @@
       "action_status": null,
       "n": null,
       "resource_type": "html",
-      "fetch_total_count": 29,
-      "fetch_fresh_count": 29,
+      "fetch_total_count": 30,
+      "fetch_fresh_count": 30,
       "fetch_cache_read_count": 0,
       "fetch_cache_fallback_count": 0,
       "fetch_cache_age_min_days": null,
       "fetch_cache_age_max_days": null,
-      "scrape_row_count": 46
+      "scrape_row_count": 49
     },
     {
       "row_type": "fetch_summary",
@@ -568,8 +583,8 @@
       "fetch_fresh_count": 134,
       "fetch_cache_read_count": 0,
       "fetch_cache_fallback_count": 1,
-      "fetch_cache_age_min_days": 7.016,
-      "fetch_cache_age_max_days": 7.016,
+      "fetch_cache_age_min_days": 14.2592,
+      "fetch_cache_age_max_days": 14.2592,
       "scrape_row_count": 0
     },
     {
@@ -8309,7 +8324,7 @@
           "source_url": "https://www.neche.org/recent-commission-actions/",
           "source_title": "Recent Commission Actions - New England Commission Higher Education",
           "source_page_url": "https://www.neche.org/recent-commission-actions/",
-          "source_page_modified": "2026-10-21",
+          "source_page_modified": "2026-12-09",
           "display_action": true,
           "public_table_strategy": "scraper_backed_keep",
           "hybrid_candidate": false,
@@ -20477,7 +20492,7 @@
           "source_url": "https://www.neche.org/recent-commission-actions/",
           "source_title": "Recent Commission Actions - New England Commission Higher Education",
           "source_page_url": "https://www.neche.org/recent-commission-actions/",
-          "source_page_modified": "2026-10-21",
+          "source_page_modified": "2026-12-09",
           "display_action": true,
           "public_table_strategy": "scraper_backed_keep",
           "hybrid_candidate": false,
@@ -26081,7 +26096,7 @@
           "source_url": "https://www.neche.org/recent-commission-actions/",
           "source_title": "Recent Commission Actions - New England Commission Higher Education",
           "source_page_url": "https://www.neche.org/recent-commission-actions/",
-          "source_page_modified": "2026-10-21",
+          "source_page_modified": "2026-12-09",
           "display_action": true,
           "public_table_strategy": "scraper_backed_keep",
           "hybrid_candidate": false,
